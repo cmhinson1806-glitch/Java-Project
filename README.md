@@ -63,3 +63,22 @@ These classes inherit from the `Account` class and represent specific types of a
 
 Feel free to explore and extend the application for additional features and improvements.
 
+# Core Java CLI Banking Application — Phase 1 Plan
+
+## Original Project & Attribution
+
+- **Source Repository:** [RaiyanMahin/Java-Project](https://github.com/RaiyanMahin/Java-Project)
+- **Original Author:** RaiyanMahin
+- **Existing Functionality:** A console-based Core Java banking application using object-oriented programming (`Account` base class with `SavingsAccount`, `SalaryAccount`, and `CurrentAccount` types, managed via a menu in `Main` / `BankingApplication`). Users can create accounts, view account details, deposit and withdraw funds, update balances, search by account number, and delete accounts.
+
+## Planned New Feature (Phase 2)
+
+I plan to add **Account-to-Account Transfers and Per-Account Transaction History**:
+
+1. **Transaction Record (`Transaction` class):** Represent individual operations (type, amount, timestamp, and related account/description) and format them cleanly for console output.
+2. **Account History (`Account` class):** Maintain a list of `Transaction` entries on each account and provide a method to display an account's transaction history.
+3. **Transfer & Menu Integration (`BankingApplication` / `Main`):**
+   - Add a transfer method that verifies source and destination accounts, checks available balance/withdrawal rules on the source account, updates both balances, and records matching debit/credit transactions.
+   - Record deposits and withdrawals as transactions.
+   - Add a console menu option to view transaction history for a specific account number.
+
